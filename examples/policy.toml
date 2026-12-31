@@ -1,0 +1,8 @@
+[dep-sentinel]
+fail_on = "high"
+
+[[dep-sentinel.ignore]]
+id = "CVE-2018-18074"
+package = "requests"
+reason = "demo ignore, remove in production"
+expires = "2099-01-01"

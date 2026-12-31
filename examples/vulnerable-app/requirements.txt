@@ -1,0 +1,3 @@
+# pinned on purpose for the demo
+requests==2.19.0
+flask>=2.0

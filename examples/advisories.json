@@ -1,0 +1,94 @@
+[
+  {
+    "ecosystem": "PyPI",
+    "name": "requests",
+    "versions": [
+      "2.19.0"
+    ],
+    "vuln": {
+      "id": "GHSA-x84v-xcm2-53pg",
+      "aliases": [
+        "CVE-2018-18074"
+      ],
+      "summary": "requests before 2.20.0 leaks Authorization header on redirect (demo record)",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N"
+        }
+      ],
+      "affected": [
+        {
+          "package": {
+            "name": "requests",
+            "ecosystem": "PyPI"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "2.20.0"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "WEB",
+          "url": "https://github.com/psf/requests/security/advisories/GHSA-x84v-xcm2-53pg"
+        }
+      ],
+      "published": "2018-10-09T00:00:00Z"
+    }
+  },
+  {
+    "ecosystem": "npm",
+    "name": "lodash",
+    "versions": [
+      "4.17.20"
+    ],
+    "vuln": {
+      "id": "GHSA-35jh-r3h4-6jhm",
+      "aliases": [
+        "CVE-2021-23337"
+      ],
+      "summary": "lodash command injection via template (demo record)",
+      "database_specific": {
+        "severity": "HIGH"
+      },
+      "affected": [
+        {
+          "package": {
+            "name": "lodash",
+            "ecosystem": "npm"
+          },
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "4.17.21"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "WEB",
+          "url": "https://github.com/lodash/lodash/security/advisories/GHSA-35jh-r3h4-6jhm"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dep-sentinel"
+version = "0.1.0"
+description = "Scan dependency manifests and lockfiles for known vulnerabilities via OSV, with history diffs and CI gates"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+keywords = ["security", "dependencies", "osv", "vulnerability-scanner", "sarif"]
+classifiers = ["Development Status :: 3 - Alpha", "License :: OSI Approved :: MIT License", "Topic :: Security"]
+
+[project.scripts]
+dep-sentinel = "dep_sentinel.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
